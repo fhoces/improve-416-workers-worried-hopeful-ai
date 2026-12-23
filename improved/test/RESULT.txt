@@ -1,0 +1,27 @@
+MADE UP, FOR EXECUTION ONLY: tests of code/share.R
+passed  the script finishes on a .sav file
+passed  the two planted shares of all workers come back
+passed  the shares among those who had heard use the smaller base
+passed  the five rows of a feeling add up to 100
+passed  the no answer code is kept apart from not asked
+passed  the unweighted share differs from the planted one
+passed  people without a primary job are left out of the base
+passed  the share with some or more of the work done with AI comes back
+passed  the share expecting fewer opportunities comes back
+passed  shares far from the printed ones give MISS
+passed  the output of a made-up file says so
+passed  the text of the questions is not written to the output
+passed  one share right and the other wrong is no match
+passed  the script finishes on a zip
+passed  names without the wave's suffix are found
+passed  an unknown weight name stops the script and lists the columns
+passed  the weight can then be named by hand
+passed  a missing side column skips its check and says so
+passed  a missing main column stops the script
+passed  reversed codes stop the script
+passed  items in another order than the questionnaire's stop the script
+passed  a broken route stops the script
+passed  two shares that round to the printed ones give MATCH
+passed  a share in the 4 percent band with another rounding gives ASK
+passed  right shares on another base give ASK
+25 of 25 passed

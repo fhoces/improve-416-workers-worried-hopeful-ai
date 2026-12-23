@@ -1,0 +1,10 @@
+input: W157_Oct24.zip
+columns: weight=WEIGHT_W157, jobnum=JOBNUM_W157, heard=AIWRKHEARD_W157, hopeful=AIWRKFEEL_a_W157, worried=AIWRKFEEL_c_W157, excited=AIWRKFEEL_b_W157, overwhelmed=AIWRKFEEL_d_W157, done=AIWRKDONE1_W157, oppo=AIWRKOPPO_W157
+feelings whose column label names them: hopeful, excited, worried, overwhelmed
+other columns that look like a weight: none
+rows in the file: 5395; left out, no single primary job or no answer on it: 122
+main number, worried: 51.61 percent of workers (n = 5273); printed 52 (n = 5273)
+main number, hopeful: 35.79 percent of workers (n = 5273); printed 36 (n = 5273)
+verdict: MATCH
+all printed shares: 51 of 51 agree at the printed rounding
+printed bases: 12 of 12 agree

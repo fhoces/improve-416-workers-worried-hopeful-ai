@@ -5,8 +5,8 @@
 | Study | U.S. Workers Are More Worried Than Hopeful About Future AI Use in the Workplace |
 | Authors | Luona Lin and Kim Parker, Pew Research Center, 2025 |
 | Version used | Report of 25 February 2025, https://www.pewresearch.org/social-trends/2025/02/25/u-s-workers-are-more-worried-than-hopeful-about-future-ai-use-in-the-workplace/, with its topline |
-| Census score before | 4 of 7: code not published; the survey house publishes the table of results, and the survey file behind a free account |
-| Census score after | 6 of 7: the calculation runs on the survey file and gives the published numbers; marks "our code", "the survey house's weights as shipped" |
+| Census score before | 3 of 6: code not published; the survey house publishes the table of results, and the survey file behind a free account |
+| Census score after | 5 of 6: the calculation runs on the survey file and gives the published numbers; marks "our code", "the survey house's weights as shipped" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 2.60 dollars at API list prices: 1.20 for the searches, the code and its checks and 1.40 for the second check and this repository |
@@ -36,7 +36,7 @@ One script, `code/share.R`, written from the questionnaire and the table of resu
 - A second agent computed the two main numbers again in Python, from the other copy of the data in the download and before reading the script: 51.61 and 35.79 percent. It then computed the 51 shares the same way, and all 51 agree. It also computed 16 shares that the report prints and the script does not, on AI users, on the use of chatbots at work and on age groups. All 16 agree.
 
 ## 5. What it does not do
-It does not build the weights. The survey house describes them in words and ships them ready-made in the file, which is why the score is 6 and not 7. It gives no margins of error, and it does not check the survey itself. The script does not compute the report's shares by age, income and other groups, or those on chatbots. The public file may differ a little from the one behind the report: its readme says that some values of a few respondents were exchanged to protect their privacy.
+It does not build the weights. The survey house describes them in words and ships them ready-made in the file, which is why the score is 5 and not 6. It gives no margins of error, and it does not check the survey itself. The script does not compute the report's shares by age, income and other groups, or those on chatbots. The public file may differ a little from the one behind the report: its readme says that some values of a few respondents were exchanged to protect their privacy.
 
 ## 6. Choices the paper does not state
 The base (workers with one job or a main job, with those who had heard nothing of AI at work or gave no answer) is printed in the table of results. The readme in the download confirms the rule on jobs. The name of the weight was open before the file was read: the readme names `WEIGHT_W157` as the one used for all reports of the survey house, and none of the other 151 columns of the file is a weight. The readme adds that special weights, made for unusual analyses, are given on request. It does not say that this report used one, and the shares agree without it. All choices are in `out/choices.tsv`.
